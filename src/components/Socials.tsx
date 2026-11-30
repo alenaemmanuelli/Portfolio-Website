@@ -10,11 +10,7 @@ export function Socials() {
           rel="noreferrer"
           aria-label="LinkedIn"
         >
-          <img
-            className="social-link__button"
-            src="/assets/social-button.svg"
-            alt=""
-          />
+          <span className="social-link__button" aria-hidden="true" />
           <img className="social-link__icon" src="/assets/linkedin.svg" alt="" />
         </a>
         <a
@@ -24,11 +20,7 @@ export function Socials() {
           rel="noreferrer"
           aria-label="GitHub"
         >
-          <img
-            className="social-link__button"
-            src="/assets/social-button.svg"
-            alt=""
-          />
+          <span className="social-link__button" aria-hidden="true" />
           <img className="social-link__icon" src="/assets/github.svg" alt="" />
         </a>
       </div>
