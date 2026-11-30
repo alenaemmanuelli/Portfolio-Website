@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Social Icon">
+<circle id="Ellipse 15" cx="150" cy="150" r="150" fill="url(#paint0_radial_0_78)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_78" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 150) rotate(90) scale(150)">
+<stop offset="0.33" stop-color="#2A388A"/>
+<stop offset="1" stop-color="#091143"/>
+</radialGradient>
+</defs>
+</svg>
