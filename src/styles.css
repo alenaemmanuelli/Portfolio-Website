@@ -2,10 +2,11 @@
 
 :root {
   --color-background: #020724;
-  --color-blue: #2a388a;
-  --color-blue-dark: #091143;
+  --color-blue: #091143;
+  --color-blue-light: #2a388a;
   --color-text: #ffffff;
-  --color-muted: #d9d9d9;
+  --color-pink: #e01989;
+  --color-pink-light: #fccbf0;
   --color-accent: #ff5cb8;
   --font-display: "Bebas Neue", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
@@ -62,7 +63,7 @@ a {
   align-items: center;
   padding: 17px 0;
   border-radius: 30px;
-  background: linear-gradient(270deg, #2a388a -15%, #091143 100%);
+  background: linear-gradient(270deg, var(--color-blue-light) -15%, var(--color-blue) 100%);
 }
 
 .navbar__logo {
@@ -71,7 +72,7 @@ a {
   aspect-ratio: 1;
   flex: 0 0 auto;
   border-radius: 50%;
-  background: var(--color-muted);
+  background: var(--color-blue);
 }
 
 .navbar__links {
@@ -132,7 +133,11 @@ a {
 
 .hero__name {
   margin: 1.4rem 0 0;
-  background: linear-gradient(115deg, #e01989 0%, #f59ed6 75%, #fccbf0 100%);
+  background: radial-gradient(
+    ellipse at center,
+    var(--color-pink) 0%,
+    var(--color-pink-light) 100%
+  );
   background-clip: text;
   color: transparent;
   font-family: var(--font-display);
@@ -155,16 +160,27 @@ a {
 
 .gradient-button {
   display: inline-flex;
-  min-height: 54px;
+  min-height: 100px;
   align-items: center;
   justify-content: center;
   border: 0;
-  border-radius: 999px;
-  background: radial-gradient(ellipse at 50% 100%, #e01989 0%, #6f155f 46%, #091143 100%);
+  border-radius: 40px;
+  padding: 0 12px;
+  background: radial-gradient(
+    ellipse 52% 100% at 50% 100%,
+    #e01989 0%,
+    #ab1777 25%,
+    #751566 50%,
+    #5a145d 62.5%,
+    #3f1355 75%,
+    #24124c 87.5%,
+    var(--color-blue) 100%
+  );
   color: var(--color-text);
   cursor: pointer;
   font-family: var(--font-body);
-  font-size: 1.25rem;
+  font-size: 3rem;
+  font-weight: 400;
   text-decoration: none;
   transition: filter 160ms ease, transform 160ms ease;
 }
@@ -182,7 +198,6 @@ a {
 
 .gradient-button:disabled {
   cursor: not-allowed;
-  opacity: 0.88;
 }
 
 .hero__cta {
@@ -191,7 +206,6 @@ a {
   grid-column: 1 / -1;
   justify-self: center;
   margin-top: 8rem;
-  font-size: 2rem;
 }
 
 .section-rule {
@@ -236,34 +250,52 @@ a {
 
 .project-card__preview {
   min-height: 100%;
-  background: var(--color-muted);
+  background: #d9d9d9;
 }
 
 .project-card__details {
   position: relative;
-  padding: 4.25rem 1.5rem 1.5rem;
-  background: radial-gradient(ellipse at 100% 100%, #2a388a 0%, #1a2467 42%, #091143 100%);
+  padding: 4.25rem 1.5rem 1rem;
+  background: radial-gradient(
+    ellipse 96% 100% at 50% 100%,
+    var(--color-blue-light) 0%,
+    #1a2467 40%,
+    var(--color-blue) 80%
+  );
 }
 
 .project-card__details h3 {
   margin: 0 0 1.25rem;
+  font-family: var(--font-mono);
   font-size: 2rem;
   font-weight: 800;
-  text-align: center;
+  line-height: 1.2;
+  text-align: left;
 }
 
 .project-card__details p {
   margin: 0;
-  font-size: 1.1rem;
-  line-height: 1.5;
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.3;
 }
 
 .project-card__arrow {
   position: absolute;
-  top: 1.25rem;
-  right: 1.25rem;
+  top: 1.5rem;
+  right: 1.5rem;
+  display: block;
   width: 32px;
   height: 32px;
+  background-color: var(--color-text);
+  -webkit-mask: url("/assets/external-link.svg") center / contain no-repeat;
+  mask: url("/assets/external-link.svg") center / contain no-repeat;
+  transition: background-color 160ms ease;
+}
+
+.project-card__arrow:hover {
+  background-color: var(--color-pink);
 }
 
 .about-section {
@@ -310,7 +342,7 @@ a {
 .accordion__item {
   overflow: hidden;
   border-radius: 20px;
-  background: linear-gradient(270deg, #2a388a -10%, #1a2567 44%, #091143 100%);
+  background: linear-gradient(270deg, var(--color-blue-light) -10%, var(--color-blue) 100%);
 }
 
 .accordion__trigger {
@@ -325,7 +357,7 @@ a {
   background: transparent;
   color: var(--color-text);
   cursor: pointer;
-  font: 300 clamp(1.5rem, 4.5vw, 4rem) / 1.15 var(--font-mono);
+  font: 100 clamp(1.5rem, 4.5vw, 4rem) / 1.15 var(--font-mono);
   text-align: left;
 }
 
@@ -347,8 +379,10 @@ a {
 
 .accordion__panel {
   padding: 0 4.7% 1.5rem;
-  color: rgb(255 255 255 / 80%);
+  color: var(--color-text);
+  font-family: var(--font-mono);
   font-size: 1rem;
+  font-weight: 100;
 }
 
 .resume-cta {
@@ -358,8 +392,6 @@ a {
 
 .resume-cta .gradient-button {
   width: min(600px, 100%);
-  min-height: 100px;
-  font-size: 2rem;
 }
 
 .socials-section {
@@ -420,7 +452,7 @@ a {
   align-items: center;
   justify-content: flex-end;
   padding: 0 1.5rem;
-  background: var(--color-blue);
+  background: var(--color-blue-light);
   font-family: var(--font-body);
   font-size: 0.9rem;
 }
@@ -573,10 +605,12 @@ a {
   }
 
   .hero__cta {
-    width: min(75%, 300px);
-    min-height: 44px;
+    width: min(100%, 480px);
     margin-top: 2rem;
-    font-size: 1rem;
+  }
+
+  .gradient-button {
+    font-size: clamp(1.125rem, 6vw, 2rem);
   }
 
   .portfolio-section {
@@ -660,9 +694,7 @@ a {
   }
 
   .resume-cta .gradient-button {
-    width: min(60%, 220px);
-    min-height: 42px;
-    font-size: 0.95rem;
+    width: min(100%, 360px);
   }
 
   .socials-section {

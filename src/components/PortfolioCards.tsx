@@ -5,11 +5,7 @@ function ProjectCard({ number }: { number: number }) {
     <article className="project-card" aria-label={`Project ${number}`}>
       <div className="project-card__preview" aria-hidden="true" />
       <div className="project-card__details">
-        <img
-          className="project-card__arrow"
-          src="/assets/external-link.svg"
-          alt=""
-        />
+        <span className="project-card__arrow" aria-hidden="true" />
         <h3>Project Title</h3>
         <p>
           Lorem ipsum dolor sit amet consectetur adipiscing elit. Amet
