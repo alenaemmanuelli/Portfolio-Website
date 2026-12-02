@@ -1,15 +1,14 @@
 const navigation = [
-  { label: "Home", href: "#home", icon: "nav-icon-5.svg" },
-  { label: "Portfolio", href: "#portfolio", icon: "nav-icon-1.svg" },
-  { label: "About", href: "#about", icon: "nav-icon-2.svg" },
-  { label: "Education", href: "#education", icon: "nav-icon-3.svg" },
-  { label: "More", href: "#socials", icon: "nav-icon-4.svg" },
+  { label: "Home", href: "#home", icon: "navbar-home.svg" },
+  { label: "Portfolio", href: "#portfolio", icon: "navbar-portfolio.svg" },
+  { label: "About", href: "#about", icon: "navbar-about.svg" },
+  { label: "Education", href: "#education", icon: "navbar-education.svg" },
+  { label: "More", href: "#socials", icon: "navbar-more.svg" },
 ];
 
 export function Navbar() {
   return (
     <nav className="navbar" aria-label="Main navigation">
-      <a className="navbar__logo" href="#home" aria-label="Back to top" />
       <ul className="navbar__links">
         {navigation.map((item) => (
           <li key={item.label}>
