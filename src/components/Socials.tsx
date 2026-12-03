@@ -5,7 +5,7 @@ export function Socials() {
       <div className="socials-section__links">
         <a
           className="social-link"
-          href="https://www.linkedin.com/"
+          href="https://www.linkedin.com/in/alena-emmanuelli/"
           target="_blank"
           rel="noreferrer"
           aria-label="LinkedIn"
@@ -15,7 +15,7 @@ export function Socials() {
         </a>
         <a
           className="social-link"
-          href="https://github.com/"
+          href="https://github.com/alenaemmanuelli"
           target="_blank"
           rel="noreferrer"
           aria-label="GitHub"

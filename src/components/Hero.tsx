@@ -17,7 +17,7 @@ export function Hero() {
       <p className="hero__tagline">
         Where <span>art</span> meets <span>usability</span>.
       </p>
-      <a className="gradient-button hero__cta" href="#socials">
+      <a className="gradient-button hero__cta" href="mailto:alenaemm@hotmail.com">
         Let’s Work Together!
       </a>
     </header>

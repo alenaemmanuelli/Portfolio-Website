@@ -13,7 +13,7 @@ export function StoryJumperCaseStudy() {
         <p className="case-study__credits">
           <span>Alena Emmanuelli</span>, Nate Vaughan, Maria Katopodis, Adam Massey
         </p>
-        <a className="case-study__return" href="/">
+        <a className="gradient-button case-study__return" href="/">
           Return to Portfolio
         </a>
       </header>
