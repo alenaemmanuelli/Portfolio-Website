@@ -6,8 +6,13 @@ import { Navbar } from "./components/Navbar";
 import { PortfolioCards } from "./components/PortfolioCards";
 import { ResumeCTA } from "./components/ResumeCTA";
 import { Socials } from "./components/Socials";
+import { StoryJumperCaseStudy } from "./components/StoryJumperCaseStudy";
 
 export default function App() {
+  if (window.location.pathname === "/storyjumper-redesign") {
+    return <StoryJumperCaseStudy />;
+  }
+
   return (
     <>
       <Navbar />

@@ -1,20 +1,18 @@
-const projects = [1, 2, 3, 4];
-
-function ProjectCard({ number }: { number: number }) {
+function ProjectCard() {
   return (
-    <article className="project-card" aria-label={`Project ${number}`}>
+    <a className="project-card" href="/storyjumper-redesign" aria-label="View StoryJumper Redesign case study">
       <div className="project-card__preview" aria-hidden="true" />
       <div className="project-card__details">
         <span className="project-card__arrow" aria-hidden="true" />
-        <h3>Project Title</h3>
+        <h3>StoryJumper Redesign</h3>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipiscing elit. Amet
-          consectetur adipiscing elit quisque faucibus ex sapien. Quisque
-          faucibus ex sapien vitae pellentesque sem placerat. Vitae pellentesque
-          sem placerat in id cursus mi.
+          A UI/UX team redesign of StoryJumper's website, driven by a heuristic
+          evaluation and two rounds of user testing. Prototyped in Figma and built
+          in VS Code, the final site features streamlined search, dark mode, and
+          a modern, accessible design.
         </p>
       </div>
-    </article>
+    </a>
   );
 }
 
@@ -23,10 +21,9 @@ export function PortfolioCards() {
     <section className="portfolio-section" id="portfolio">
       <h2 className="section-heading">My UI/UX Portfolio</h2>
       <div className="portfolio-section__cards">
-        {projects.map((number) => (
-          <ProjectCard key={number} number={number} />
-        ))}
+        <ProjectCard />
       </div>
+      <p className="portfolio-section__coming-soon">More coming soon...</p>
     </section>
   );
 }
