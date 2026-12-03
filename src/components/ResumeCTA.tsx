@@ -3,7 +3,7 @@ export function ResumeCTA() {
     <div className="resume-cta">
       <a
         className="gradient-button"
-        href="/resume.pdf"
+        href={`${import.meta.env.BASE_URL}resume.pdf`}
         download="Alena-Emmanuelli-Resume.pdf"
       >
         Download Resume

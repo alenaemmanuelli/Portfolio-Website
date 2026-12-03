@@ -4,7 +4,7 @@ export function Hero() {
       <div className="hero__identity">
         <img
           className="hero__portrait"
-          src="/assets/profile-placeholder.svg"
+          src={`${import.meta.env.BASE_URL}assets/profile-placeholder.svg`}
           alt=""
           aria-hidden="true"
         />

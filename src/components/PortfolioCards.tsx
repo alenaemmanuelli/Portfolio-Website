@@ -1,6 +1,6 @@
 function ProjectCard() {
   return (
-    <a className="project-card" href="/storyjumper-redesign" aria-label="View StoryJumper Redesign case study">
+    <a className="project-card" href="#storyjumper-redesign" aria-label="View StoryJumper Redesign case study">
       <div className="project-card__preview" aria-hidden="true" />
       <div className="project-card__details">
         <span className="project-card__arrow" aria-hidden="true" />

@@ -98,7 +98,7 @@ export function Navbar() {
               }}
             >
               <span className={`navbar__icon navbar__icon--${item.label.toLowerCase()}`}>
-                <img src={`/assets/${item.icon}`} alt="" />
+                <img src={`${import.meta.env.BASE_URL}assets/${item.icon}`} alt="" />
               </span>
               <span className="visually-hidden">{item.label}</span>
             </a>

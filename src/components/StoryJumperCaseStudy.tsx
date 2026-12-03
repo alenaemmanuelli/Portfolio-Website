@@ -1,6 +1,13 @@
-const asset = (name: string) => `/assets/storyjumper/${name}`;
+import { useEffect } from "react";
+
+const asset = (name: string) =>
+  `${import.meta.env.BASE_URL}assets/storyjumper/${name}`;
 
 export function StoryJumperCaseStudy() {
+  useEffect(() => {
+    window.scrollTo({ top: 0 });
+  }, []);
+
   const jumpToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
   return (
@@ -13,7 +20,7 @@ export function StoryJumperCaseStudy() {
         <p className="case-study__credits">
           <span>Alena Emmanuelli</span>, Nate Vaughan, Maria Katopodis, Adam Massey
         </p>
-        <a className="gradient-button case-study__return" href="/">
+        <a className="gradient-button case-study__return" href="#home">
           Return to Portfolio
         </a>
       </header>

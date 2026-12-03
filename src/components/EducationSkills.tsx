@@ -73,7 +73,7 @@ export function EducationSkills() {
               <span>{section}</span>
               <img
                 className={isOpen ? "accordion__chevron is-open" : "accordion__chevron"}
-                src="/assets/dropdown-chevron.svg"
+                src={`${import.meta.env.BASE_URL}assets/dropdown-chevron.svg`}
                 alt=""
               />
             </button>

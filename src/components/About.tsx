@@ -1,7 +1,11 @@
 export function About() {
   return (
     <section className="about-section" id="about">
-      <img className="about-section__glow" src="/assets/about-glow.svg" alt="" />
+      <img
+        className="about-section__glow"
+        src={`${import.meta.env.BASE_URL}assets/about-glow.svg`}
+        alt=""
+      />
       <div className="about-section__content">
         <h2 className="section-heading">About Me</h2>
         <p>

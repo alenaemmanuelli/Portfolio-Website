@@ -7,9 +7,22 @@ import { PortfolioCards } from "./components/PortfolioCards";
 import { ResumeCTA } from "./components/ResumeCTA";
 import { Socials } from "./components/Socials";
 import { StoryJumperCaseStudy } from "./components/StoryJumperCaseStudy";
+import { useEffect, useState } from "react";
 
 export default function App() {
-  if (window.location.pathname === "/storyjumper-redesign") {
+  const [isCaseStudy, setIsCaseStudy] = useState(
+    window.location.hash === "#storyjumper-redesign",
+  );
+
+  useEffect(() => {
+    const updateRoute = () =>
+      setIsCaseStudy(window.location.hash === "#storyjumper-redesign");
+
+    window.addEventListener("hashchange", updateRoute);
+    return () => window.removeEventListener("hashchange", updateRoute);
+  }, []);
+
+  if (isCaseStudy) {
     return <StoryJumperCaseStudy />;
   }
 
@@ -19,22 +32,22 @@ export default function App() {
       <main className="page-content">
         <Hero />
         <div className="section-rule" aria-hidden="true">
-          <img src="/assets/divider.svg" alt="" />
+          <img src={`${import.meta.env.BASE_URL}assets/divider.svg`} alt="" />
         </div>
         <PortfolioCards />
         <div className="section-rule" aria-hidden="true">
-          <img src="/assets/divider.svg" alt="" />
+          <img src={`${import.meta.env.BASE_URL}assets/divider.svg`} alt="" />
         </div>
         <About />
         <div className="section-rule" aria-hidden="true">
-          <img src="/assets/divider.svg" alt="" />
+          <img src={`${import.meta.env.BASE_URL}assets/divider.svg`} alt="" />
         </div>
         <section className="extras-section" id="education">
           <EducationSkills />
           <ResumeCTA />
         </section>
         <div className="section-rule" aria-hidden="true">
-          <img src="/assets/divider.svg" alt="" />
+          <img src={`${import.meta.env.BASE_URL}assets/divider.svg`} alt="" />
         </div>
         <Socials />
       </main>

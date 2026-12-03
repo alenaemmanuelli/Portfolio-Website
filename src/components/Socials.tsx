@@ -11,7 +11,11 @@ export function Socials() {
           aria-label="LinkedIn"
         >
           <span className="social-link__button" aria-hidden="true" />
-          <img className="social-link__icon" src="/assets/linkedin.svg" alt="" />
+          <img
+            className="social-link__icon"
+            src={`${import.meta.env.BASE_URL}assets/linkedin.svg`}
+            alt=""
+          />
         </a>
         <a
           className="social-link"
@@ -21,7 +25,11 @@ export function Socials() {
           aria-label="GitHub"
         >
           <span className="social-link__button" aria-hidden="true" />
-          <img className="social-link__icon" src="/assets/github.svg" alt="" />
+          <img
+            className="social-link__icon"
+            src={`${import.meta.env.BASE_URL}assets/github.svg`}
+            alt=""
+          />
         </a>
       </div>
     </section>
