@@ -172,8 +172,16 @@ export function StoryJumperCaseStudy() {
 
         <section className="case-study__final">
           <h2>Final Product</h2>
-          <h3>Our Redesign</h3>
-          <h3>Original Website</h3>
+          <h3>
+            <a href="https://storyjumper.netlify.app/" target="_blank" rel="noopener noreferrer">
+              Our Redesign
+            </a>
+          </h3>
+          <h3>
+            <a href="https://www.storyjumper.com/" target="_blank" rel="noopener noreferrer">
+              Original Website
+            </a>
+          </h3>
         </section>
       </div>
 

@@ -730,6 +730,19 @@ a {
   line-height: 1.2;
 }
 
+.case-study__final h3 a {
+  display: inline-block;
+  color: inherit;
+  text-decoration: none;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+.case-study__final h3 a:hover,
+.case-study__final h3 a:focus-visible {
+  color: #fff;
+  transform: translateY(-4px);
+}
+
 .case-study__footer {
   display: flex;
   min-height: 64px;
