@@ -775,9 +775,10 @@ a {
 .about-section {
   position: relative;
   display: grid;
-  min-height: 770px;
+  width: min(1108px, 100%);
+  min-height: min(522px, 47vw);
   place-items: center;
-  margin: 3rem auto;
+  margin: 1rem auto;
   isolation: isolate;
 }
 
@@ -786,20 +787,61 @@ a {
   z-index: -1;
   top: 50%;
   left: 50%;
-  width: min(100%, 1115px);
+  width: 100%;
   height: auto;
   transform: translate(-50%, -50%);
 }
 
 .about-section__content {
-  width: min(900px, 100%);
+  display: flex;
+  width: min(1050px, 100%);
+  flex-direction: column;
+  gap: 17px;
 }
 
-.about-section__content p {
-  margin: 3.5rem 0 0;
+.about-section__title {
+  margin: 0;
+  color: #ff5cb8;
+  font-family: var(--font-mono);
+  font-size: clamp(1.5rem, 3.61vw, 2.5rem);
+  font-weight: 400;
+  line-height: normal;
+}
+
+.about-section__headline {
+  margin: 0;
   font-family: var(--font-body);
-  font-size: clamp(1rem, 2.2vw, 2rem);
-  line-height: 1.45;
+  font-size: clamp(2rem, 4.7vw, 3.25rem);
+  font-weight: 400;
+  line-height: normal;
+}
+
+.about-section__description,
+.about-section__availability {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 2.17vw, 1.5rem);
+  font-weight: 400;
+  line-height: normal;
+}
+
+.about-section__description {
+  color: #cad1ff;
+}
+
+.about-section__availability {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  color: #ff5cb8;
+  white-space: nowrap;
+}
+
+.about-section__star {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  margin-top: 2px;
 }
 
 .extras-section {
@@ -1147,9 +1189,6 @@ a {
     font-size: 0.95rem;
   }
 
-  .about-section {
-    min-height: min(770px, 70vw);
-  }
 }
 
 @media (max-width: 600px) {
@@ -1369,13 +1408,19 @@ a {
 
   .about-section {
     min-height: 300px;
-    margin: 2.5rem auto;
+    margin: 1rem auto;
+    padding-top: 0;
   }
 
-  .about-section__content p {
-    margin-top: 1.5rem;
-    font-size: 0.72rem;
-    line-height: 1.5;
+  .about-section__availability {
+    gap: 0.625rem;
+    white-space: normal;
+  }
+
+  .about-section__star {
+    width: 20px;
+    height: 20px;
+    flex-basis: 20px;
   }
 
   .extras-section {
